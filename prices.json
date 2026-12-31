@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-30T16:42:20.587264+00:00",
+  "updatedAt": "2026-12-31T16:54:07.247053+00:00",
   "prices": {
-    "^GSPC": {
-      "price": 7349.37,
-      "dayChg": 0.0,
-      "dayPct": 0.0,
-      "currency": "USD",
-      "fetchedAt": "2026-12-30T16:42:20.524087+00:00"
-    },
     "^KS11": {
       "price": 5177.8,
       "dayChg": 0.0,
       "dayPct": 0.0,
       "currency": "KRW",
-      "fetchedAt": "2026-12-30T16:42:20.587225+00:00"
+      "fetchedAt": "2026-12-31T16:54:07.125656+00:00"
+    },
+    "^GSPC": {
+      "price": 7239.07,
+      "dayChg": 0.0,
+      "dayPct": 0.0,
+      "currency": "USD",
+      "fetchedAt": "2026-12-31T16:54:07.247014+00:00"
     }
   }
 }
